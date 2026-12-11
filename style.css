@@ -1,0 +1,250 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body{
+    font-family: Serif Display;
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+/* navbar */
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 150px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    background-color: aliceblue;
+}
+
+.nav img {
+    width: 10%;
+    height: 2rem;
+}
+
+.navbar{
+    display: flex;
+    gap: 2rem;
+}
+
+.sous-nav{
+    padding: 15px;
+    display: flex;
+    gap: 2rem;
+}
+
+.sous-nav a {
+    color: hsl(270, 9%, 17%);
+}
+
+.view {
+    background-color: hsl(270, 9%, 17%);
+    width: 10rem;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* section 1 */
+
+.hum{
+    background-color: hsl(256, 26%, 20%);
+    background-size: auto;
+    height: 35rem;
+}
+
+.hums {
+    padding: 15px 150px;
+    
+}
+
+.your{
+    margin-top: -28rem;
+}
+
+.how{
+    margin-top: -44rem;
+}
+
+.bds {
+    margin-left: 93rem;
+    width: 20%;
+    margin-top: -3rem;
+}
+
+.hums hr {
+    width: 5rem;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.hums h1{
+    font-size: ;
+}
+
+.image {
+    width: 25%;
+    margin-left: 75rem;
+    margin-top: 250px;
+}
+
+.bdg img {
+    width: 10%;
+    margin-left: -10rem;
+    margin-top: -5rem;
+}
+
+.your h1 {
+    font-size: 4rem;
+    color: white;
+    margin-bottom: 30px;
+}
+
+.your p {
+    color: white;
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    line-height: 35px;
+}
+
+.your a {
+    background-color: whitesmoke;
+    display: inline-block;
+    width: 10rem;
+    color: hsl(270, 9%, 17%);
+    text-align: center;
+    padding: 15px;
+    margin-bottom: 30px;
+}
+
+/* section 2 */
+
+.were{
+    padding: 15px 150px;
+    margin-top: 14rem;
+}
+
+.were h1{
+    font-size: 4rem;
+    color: hsl(270, 9%, 17%);
+}
+
+.ima {
+    margin-top: 2rem;
+    display: flex;
+    gap: 15rem;
+}
+
+.snap img {
+    width: 40%;
+}
+
+.snap h2 {
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    color: hsl(270, 9%, 17%);
+}
+
+.snap p {
+    line-height: 25px;
+    font-size: 20px;
+    color: rgb(167, 164, 164);
+}
+
+/* section 3  */
+.finds {
+    padding: 15px 150px;
+    background-color: hsl(256, 26%, 20%);
+    margin-left: 9rem;
+    width: 96rem;
+    height: 15.6rem;
+    margin-bottom: 5rem;
+}
+
+.finds img {
+    margin-left: 59.5rem;
+    margin-top: -0.9rem;
+}
+
+.out {
+    margin-top: -10rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.out h1{
+    margin-left: -6rem;
+    color: white;
+    font-size: 3rem;
+}
+
+
+.out a {
+    background-color: white;
+    display: inline-block;
+    text-align: center;
+    padding: 15px;
+    width: 10rem;
+    height: 3rem;
+    cursor: pointer;
+}
+
+/* footer */
+
+footer{
+    background-color: whitesmoke;
+}
+
+.last {
+    padding: 15px 150px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.icon {
+    display: flex;
+    gap: 2rem;
+}
+
+footer hr {
+    margin-left: 9.5rem;
+    width: 100rem;
+}
+
+.comp {
+    background-image: url(asset/images/bg-pattern-footer-desktop.svg);
+    background-repeat: no-repeat;
+    padding: 15px 150px;
+    display: flex;
+    justify-content:space-between;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.comp p {
+    color: rgb(155, 152, 152);
+    margin-bottom: 2rem;
+}
+
+.faq {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 1rem;
+}
+
+.faq a{
+    color: hsl(256, 26%, 20%);
+}
+
+.faq a,a{
+    color: hsl(256, 26%, 20%);
+    font-size: 1.5rem;
+}
